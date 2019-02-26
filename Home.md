@@ -120,4 +120,4 @@ the following breadboard was created:
 
 
 
-_all of the schematics(**) were collected from https://arduino.cc.com/_
+_all of the schematics(**) were collected from https://www.arduino.cc/_
