@@ -18,28 +18,30 @@ The purpose of this lab is to learn the basics on microcontrollers. The open-sou
 ### Assembly Procedures
 
 #### I:
-
+Connected the arduino to the computer and ran the arduino program
 
 #### II:
-
+![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/IMG_7212.jpg)
 
 ### III: 
-
+![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/IMG_7207.jpg)
 
 ### IV:
-
+Modified part III to show Volts instead of A/D counts
 
 ### V:
-
+Modified part III again. First, the program was changed to read pin A1 instead of pin A0. Then, the program was changed again to read both A1 and A0.
+![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/IMG_7208.jpg)
 
 ### VI:
-
+![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/IMG_7210.jpg)
 
 ### VII:
-
+Modified part VI to control an LED.
+![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/IMG_7211.jpg)
 
 ### VIII:
-
+![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/IMG_7213.jpg)
 
 ### Test Equipment
 * Arduino
@@ -72,7 +74,28 @@ The purpose of this lab is to learn the basics on microcontrollers. The open-sou
 
 
 ### Test Results
+#### I: 
+ 
+
+#### II: 
+
+
+#### III: 
+
+
+### IV:
+
+
+### V:
+
+
+### VI:
+
+
+### VII:
+
+
+### VIII:
 
 
 ### Discussion
-
