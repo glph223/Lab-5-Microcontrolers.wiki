@@ -12,13 +12,13 @@ The purpose of this lab is to learn the basics on microcontrollers. The open-sou
 * potentiometer
 * red LED
 * laptop
-* arduino board
+* Arduino board
 * switch
 
 ### Assembly Procedures
 
 #### I:
-Connected the arduino to the computer and ran the arduino program
+Connected the Arduino to the computer and ran the Arduino program.
 
 #### II:
 Based on the schematic(**) below:
@@ -27,33 +27,35 @@ Based on the schematic(**) below:
 the following breadboard was created:
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/IMG_7212.jpg)
 
-### III: 
+#### III: 
 Based on the schematic(**) below:
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/Screen%20Shot%202019-02-26%20at%204.07.46%20PM.png)
 
 the following breadboard was created:
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/IMG_7207.jpg)
 
-### IV:
-Modified part III to show Volts instead of A/D counts
+Once the breadboard was set up, the Arduino code was changed to float which showed decimals in the serial output.
 
-### V:
-Modified part III again. First, the program was changed to read pin A1 instead of pin A0. Then, the program was changed again to read both A1 and A0. The breadboard was altered as follows:
+#### IV:
+Modified part III to show volts instead of A/D counts
+
+#### V:
+Modified part III again. First, the program was changed to read pin A1 instead of pin A0. Then, the program was changed again to read both A1 and A0. The breadboard was altered to read pins A1 and A0 as follows:
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/IMG_7208.jpg)
 
-### VI:
+#### VI:
 Based on the schematic(**) below:
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/Screen%20Shot%202019-02-26%20at%204.08.44%20PM.png)
 
 the following breadboard was created:
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/IMG_7210.jpg)
 
-### VII:
+#### VII:
 Modified part VI to control an LED.
-The breadboard was altered as follows:
+The breadboard was altered by adding an LED as follows:
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/IMG_7211.jpg)
 
-### VIII:
+#### VIII:
 Based on the schematic(**) below:
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/Screen%20Shot%202019-02-26%20at%204.09.14%20PM.png)
 
@@ -75,44 +77,40 @@ the following breadboard was created:
 #### III: 
 
 
-### IV:
+#### IV:
 
 
-### V:
+#### V:
 
 
-### VI:
+#### VI:
 
 
-### VII:
+#### VII:
 
 
-### VIII:
+#### VIII:
 
 
 ### Test Results
-#### I: 
- 
+The following are the answers to the questions within the lab manual.
 
-#### II: 
+#### II: The Blink Arduino program causes the LED on Digital Pin 13 to blink on and off every one second. The major sections of the Blink program are setup and loop. The setup function runs once when you power on the Arduino board or reset it. This specific setup made pin 13 an output. The loop function runs forever. This turns on the LED at pin 13, waits for one second, then turns off the LED, waits for one second, and turns back on the LED. This process with repeat infinitely. 
 
+#### III: The Arduino code showed numbers with decimals when serial output was opened.
 
-#### III: 
+#### IV: The Arduino code was modified to display volts instead of A/D counts when serial output was opened. The readings shown were 3.45V. 
 
-
-### IV:
-
-
-### V:
+#### V: The Arduino code was modified to read pins A1 and A0. When serial output was opened we got readings of 3.45V from A0 and 4.02V from A1.
 
 
-### VI:
+#### VI: When the button on the Arduino board was pushed the serial output had readings of 1 and when the button was not pushed the readings were 0.
 
 
-### VII:
+#### VII: The LED would only stay on when the button was being held.
 
 
-### VIII:
+#### VIII: The potentiometer would dim and brighten the LED. When the potentiometer was at 0 then the LED was off and as the potentiometer increased so did the brightness of the LED.
 
 
 ### Discussion
