@@ -107,7 +107,10 @@ The main sections of an Arduino program are declarations, setup, and loop. Decla
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/Blink.png)
 
 *OG DigitalReadSerial*
-![](
+![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/DigitalReadSerial.png)
+
+*OG AnalogReadSerial*
+![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/OG%20AnalogReadSerial.png)
 
 
 *below is the code for decimal readings*
