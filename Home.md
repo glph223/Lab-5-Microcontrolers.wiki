@@ -67,30 +67,7 @@ the following breadboard was created:
 * Digital MultiMeter
 
 ### Test Procedure
-
-#### I: 
- 
-
-#### II: 
-
-
-#### III: 
-
-
-#### IV:
-
-
-#### V:
-
-
-#### VI:
-
-
-#### VII:
-
-
-#### VIII:
-
+The general procedure from parts I-VIII is to first, open the program needed. Then, follow the schematic and build it on your breadboard. Next, edit the code if specified in the lab manual. Once the code is complete verify and upload to the Arduino board. The code should run and get the results needed.
 
 ### Test Results
 The following are the answers to the questions within the lab manual.
