@@ -72,22 +72,29 @@ The general procedure from parts I-VIII is to first, open the program needed. Th
 ### Test Results
 The following are the answers to the questions within the lab manual.
 
-#### II: The Blink Arduino program causes the LED on Digital Pin 13 to blink on and off every one second. The major sections of the Blink program are setup and loop. The setup function runs once when you power on the Arduino board or reset it. This specific setup made pin 13 an output. The loop function runs forever. This turns on the LED at pin 13, waits for one second, then turns off the LED, waits for one second, and turns back on the LED. This process with repeat infinitely. 
+#### II: 
+The Blink Arduino program causes the LED on Digital Pin 13 to blink on and off every one second. The major sections of the Blink program are setup and loop. The setup function runs once when you power on the Arduino board or reset it. This specific setup made pin 13 an output. The loop function runs forever. This turns on the LED at pin 13, waits for one second, then turns off the LED, waits for one second, and turns back on the LED. This process with repeat infinitely. 
 
-#### III: The Arduino code showed numbers with decimals when serial output was opened.
+#### III: 
+The Arduino code showed numbers with decimals when serial output was opened.
 
-#### IV: The Arduino code was modified to display volts instead of A/D counts when serial output was opened. The readings shown were 3.45V. 
+#### IV: 
+The Arduino code was modified to display volts instead of A/D counts when serial output was opened. The readings shown were 3.45V. 
 
-#### V: The Arduino code was modified to read pins A1 and A0. When serial output was opened we got readings of 3.45V from A0 and 4.02V from A1.
-
-
-#### VI: When the button on the Arduino board was pushed the serial output had readings of 1 and when the button was not pushed the readings were 0.
-
-
-#### VII: The LED would only stay on when the button was being held.
+#### V: 
+The Arduino code was modified to read pins A1 and A0. When serial output was opened we got readings of 3.45V from A0 and 4.02V from A1.
 
 
-#### VIII: The potentiometer would dim and brighten the LED. When the potentiometer was at 0 then the LED was off and as the potentiometer increased so did the brightness of the LED.
+#### VI: 
+When the button on the Arduino board was pushed the serial output had readings of 1 and when the button was not pushed the readings were 0.
+
+
+#### VII: 
+The LED would only stay on when the button was being held.
+
+
+#### VIII: 
+The potentiometer would dim and brighten the LED. When the potentiometer was at 0 then the LED was off and as the potentiometer increased so did the brightness of the LED.
 
 
 ### Discussion
