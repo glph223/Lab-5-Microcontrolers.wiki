@@ -100,6 +100,16 @@ The potentiometer would dim and brighten the LED. When the potentiometer was at 
 ### Discussion
 The main sections of an Arduino program are declarations, setup, and loop. Declarations are shown at the beginning of the code. This section describes the different components of the code and expected outputs. This also can include who modifies the code and when it was modified. Setup runs once when it is first turned on or if it is reset. This step establishes a connection between the Arduino and the program at some specified bits per second. This section can also be used for specifying input and output pins. Loop runs over and over forever and this is also the body of the code. 
 
+*below is the code for decimal readings*
+![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/AnalogReadSerialFloat.png)
 
+*below is the code for decimal readings with decimal readings shown*
+![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/AnalogReadSerialwithSolution.png)
+
+*below is the code for part VII*
+![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/Part%20VII.png)
+
+*below is the code for part VIII*
+![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/Part%20VIII.png)
 
 _all of the schematics(**) were collected from https://www.arduino.cc/_
