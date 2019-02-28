@@ -79,7 +79,7 @@ The Blink Arduino program causes the LED on Digital Pin 13 to blink on and off e
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/Blink.png)
 
 #### III: 
-The Arduino code showed numbers with decimals, "floating values", when serial output was opened.
+The Arduino code output integer values between 0 and 1024, dependent on the position of the potentiometer, when serial output was opened.
 
 *OG AnalogReadSerial*
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/OG%20AnalogReadSerial.png)
