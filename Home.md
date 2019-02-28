@@ -67,7 +67,7 @@ the following breadboard was created:
 * Fluke 87V Digital MultiMeter
 
 ### Test Procedure
-The general procedure from parts I-VIII is to first, open the program needed. Then, follow the schematic and build it on your breadboard. Next, edit the code if specified in the lab manual. Once the code is complete verify and upload to the Arduino board. The code should run and get the results needed.
+The general procedure to complete parts I-VIII was to first open the specified example program needed and follow the given schematic to assemble the appropriate hardware on the Arduino board. Next, edit the given program if specified in the lab manual. Once the code is complete verify and upload to the Arduino board. The result should perform the desired action or output the desired values. 
 
 ### Test Results
 The following are the answers to the questions within the lab manual.
