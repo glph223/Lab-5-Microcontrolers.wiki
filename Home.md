@@ -73,32 +73,32 @@ The general procedure to complete parts I-VIII was to first open the specified e
 The following are the answers to the questions within the lab manual.
 
 #### II: 
-The Blink Arduino program causes the LED on Digital Pin 13 to blink on and off every one second. The major sections of the Blink program are setup and loop. The setup function runs once when you power on the Arduino board or reset it. This specific setup made pin 13 an output. The loop function runs forever. This turns on the LED at pin 13, waits for one second, then turns off the LED, waits for one second, and turns back on the LED. This process with repeat infinitely. 
+The Blink Arduino program causes the LED on Digital Pin 13 to blink on and off every one second. The major sections of the Blink program are setup and loop. The setup function runs once when the Arduino board is powered on, or when it is reset. This specific setup made pin 13 an output. The loop function runs forever. This program turns on the LED at pin 13, waits for one second, then turns off the LED, waits for one second, and turns back on the LED. This process repeats infinitely. 
 
 #### III: 
-The Arduino code showed numbers with decimals when serial output was opened.
+The Arduino code showed numbers with decimals, "floating values", when serial output was opened.
 
 #### IV: 
-The Arduino code was modified to display volts instead of A/D counts when serial output was opened. The readings shown were 3.45V. 
+The Arduino code was modified to display voltage output instead of A/D counts when serial output was opened. The output values shown were 3.45V. 
 
 #### V: 
-The Arduino code was modified to read pins A1 and A0. When serial output was opened we got readings of 3.45V from A0 and 4.02V from A1.
+The Arduino code was modified to read pins A1 and A0. Pin A0 output 3.45 volts and pin A1 output 4.02 volts, seen on the serial monitor.
 
 
 #### VI: 
-When the button on the Arduino board was pushed the serial output had readings of 1 and when the button was not pushed the readings were 0.
+When the button on the Arduino board was pushed the serial output had readings of 1 and when the button was not pushed the readings were 0. These are digital outputs.
 
 
 #### VII: 
-The LED would only stay on when the button was being held.
+The LED would only stay on when the button was being held. When the button was released, the LED would turn off.
 
 
 #### VIII: 
-The potentiometer would dim and brighten the LED. When the potentiometer was at 0 then the LED was off and as the potentiometer increased so did the brightness of the LED.
+The potentiometer would dim and brighten the LED. When the potentiometer was set to 0 output value, then the LED was off and as the potentiometer output value increased, so did the brightness of the LED.  
 
 
 ### Discussion
-The main sections of an Arduino program are declarations, setup, and loop. Declarations are shown at the beginning of the code. This section describes the different components of the code and expected outputs. This also can include who modifies the code and when it was modified. Setup runs once when it is first turned on or if it is reset. This step establishes a connection between the Arduino and the program at some specified bits per second. This section can also be used for specifying input and output pins. Loop runs over and over forever and this is also the body of the code. 
+The main sections of an Arduino program are declarations, setup, and loop. Declarations are shown at the beginning of the code. This section describes the different components of the code and expected outputs. This also can include modification authors and dates. Setup runs once when the Arduino is first turned on or if it is reset. This step establishes a connection between the Arduino and the program at a specified value bits per second. This section can also be used for specifying input and output pins. Loop runs over and over forever and is also the body of the code. 
 
 *OG AnalogInOutSerial*
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/AnalogInOutSerial.png)
