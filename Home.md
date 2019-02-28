@@ -37,10 +37,10 @@ the following breadboard was created:
 Once the breadboard was set up, the Arduino code was changed to float which showed decimals in the serial output.
 
 #### IV:
-Modified part III to show volts instead of A/D counts
+Part III was modified to show voltage output reading instead of A/D counts
 
 #### V:
-Modified part III again. First, the program was changed to read pin A1 instead of pin A0. Then, the program was changed again to read both A1 and A0. The breadboard was altered to read pins A1 and A0 as follows:
+Part III was modified again. First, the program was changed to read pin A1 instead of pin A0. Then, the program was changed again to read both A1 and A0. The breadboard was altered to read pins A1 and A0 as follows:
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/IMG_7208.jpg)
 
 #### VI:
