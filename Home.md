@@ -106,23 +106,25 @@ The LED would only stay on when the button was being held. When the button was r
 The potentiometer would dim and brighten the LED. When the potentiometer was set to 0 output value, then the LED was off and as the potentiometer output value increased, so did the brightness of the LED. 
 
 *OG AnalogInOutSerial*
-![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/AnalogInOutSerial.png) 
+![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/Part%20VIII.png)
+![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/Part%20VIII.png)
 
 
 ### Discussion
 The main sections of an Arduino program are declarations, setup, and loop. Declarations are shown at the beginning of the code. This section describes the different components of the code and expected outputs. This also can include modification authors and dates. Setup runs once when the Arduino is first turned on or if it is reset. This step establishes a connection between the Arduino and the program at a specified value bits per second. This section can also be used for specifying input and output pins. Loop runs over and over forever and is also the body of the code. 
 
 
-*below is the code for Modified AnalogReadSerial from part IV*
+*below is the modified  code for AnalogReadSerial from part V and VI*
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/AnalogReadSerialFloat.png)
 
 In order to display the output as a voltage rather than an A/D count, the analog input pins, A0 and A1, had to be turned into "floating values" rather than integers so as to show decimal places, and multiplied by the upper limit of the voltage supply (5V) and divided by the upper limit of the A/D count (1024). This calculation outputs the value as a voltage.
 
 
-*below is the code for part VII*
+*below is the modified code for DigitalReadSerial from part VII*
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/Part%20VII.png)
 
-*below is the code for part VIII*
-![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/Part%20VIII.png)
+To extend on the function of the push button switch from the DigitalReadSerial program, an LED was added as an output variable. In this modification, the push button switch remains an input and the LED is added as an output. Within the loop section, the state of the button is still printed to the serial monitor. However, an if loop was added to condition the button to switch on an LED. If the button state corresponded to a digital vale of 1, the LED output corresponded to a value of "high" or digital 1. Attached to the if loop, the else statement set the state of the LED to "low" or a digial value of 0, if the button switch did not have a digital value of 1 (i.e the button switch was not pressed).
+
+
 
 _all of the schematics(**) were collected from https://www.arduino.cc/_
