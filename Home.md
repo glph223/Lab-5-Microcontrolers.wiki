@@ -75,11 +75,14 @@ The following are the answers to the questions within the lab manual.
 #### II: 
 The Blink Arduino program causes the LED on Digital Pin 13 to blink on and off every one second. The major sections of the Blink program are setup and loop. The setup function runs once when the Arduino board is powered on, or when it is reset. This specific setup made pin 13 an output. The loop function runs forever. This program turns on the LED at pin 13, waits for one second, then turns off the LED, waits for one second, and turns back on the LED. This process repeats infinitely. 
 
-*OG AnalogInOutSerial*
-![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/AnalogInOutSerial.png)
+*OG Blink*
+![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/Blink.png)
 
 #### III: 
 The Arduino code showed numbers with decimals, "floating values", when serial output was opened.
+
+*OG AnalogReadSerial*
+![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/OG%20AnalogReadSerial.png)
 
 #### IV: 
 The Arduino code was modified to display voltage output instead of A/D counts when serial output was opened. The output values shown were 3.45V. 
@@ -105,9 +108,6 @@ The main sections of an Arduino program are declarations, setup, and loop. Decla
 
 *OG AnalogInOutSerial*
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/AnalogInOutSerial.png)
-
-*OG Blink*
-![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/Blink.png)
 
 *OG DigitalReadSerial*
 ![](https://github.com/glph223/Lab-5-Microcontrolers/blob/master/DigitalReadSerial.png)
