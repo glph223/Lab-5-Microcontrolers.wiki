@@ -3,7 +3,7 @@
 ## By: Greta Phillips and Alyssa Kelly
 
 ### Summary
-The purpose of this lab is to learn the basics on microcontrollers. The open-source hardware platform that was used for this lab was Arduino as the microcontroller. 
+The purpose of this lab is to learn the basics on microcontrollers. The open-source hardware platform used Arduino as the microcontroller. The overall goal of this lab was to design a circuit in which the voltage output is proportional to light intensity, to read the output using Arduino and detect a difference in lighting intensity using Arduino. Throughout the lab, several different sample codes were downloaded to the Arduino and accompanied by their appropriate hardware. Some sample codes were modified to perform slightly different tasks and these changes were accounted for in the hardware as well as the software.
  
 ### Materials
 * several different sizes of resistors
